@@ -142,12 +142,16 @@
     "custom/flatpak-updates": {
         "format": "{}  ",
         "exec": "echo 'n' | flatpak update | grep -E '[0-9]+\\.' | wc -l | sed s/0//",
+        "exec-on-event": true,
+        "on-click": ":",
         "tooltip": false,
         "interval": 300
     },
     "custom/nix-updates": {
         "format": "{}  ",
         "exec": "bash ~/.config/waybar/nixos-updates.sh",
+        "exec-on-event": true,
+        "on-click": ":",
         "tooltip": false,
         "interval": 300
     },
