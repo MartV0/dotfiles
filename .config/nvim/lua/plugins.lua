@@ -12,7 +12,7 @@ return {
                 "lua", "javascript", "python", "haskell", "c_sharp",
                 "markdown", "vue", "typescript", "css", "html", "json",
                 "scss", "vimdoc", "nix", "c", "cpp", "rust", "go", "sql",
-                "java", "ocaml"
+                "java", "ocaml", "bash", "fish"
             }
             treesitter.install(filetypes)
             vim.api.nvim_create_autocmd('FileType', {

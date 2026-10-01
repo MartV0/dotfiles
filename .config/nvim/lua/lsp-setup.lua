@@ -30,7 +30,7 @@ vim.api.nvim_create_autocmd('LspAttach', {
     end,
 })
 
-local language_servers = { "lua_ls", "pyright", "csharp_ls", "ts_ls", "vuels", "hls", "nil_ls", "gopls", "java_language_server", "rust_analyzer" };
+local language_servers = { "lua_ls", "pyright", "csharp_ls", "ts_ls", "vuels", "hls", "nil_ls", "gopls", "java_language_server", "rust_analyzer", "bashls" };
 
 function file_exists(name)
    local f=io.open(name,"r")
